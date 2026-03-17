@@ -1,0 +1,8 @@
+numpy
+opencv-python
+moviepy
+Pillow
+perlin-noise
+matplotlib
+scipy
+tqdm

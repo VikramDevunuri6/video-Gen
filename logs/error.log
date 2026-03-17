@@ -1,0 +1,19 @@
+2026-03-17 14:29:31 - Error generating video 001: [Errno 32] Broken pipe
+2026-03-17 14:57:08 - Error generating video 001: FFmpeg pipe broke: ffmpeg version 8.0.1 Copyright (c) 2000-2025 the FFmpeg developers
+  built with Apple clang version 17.0.0 (clang-1700.6.3.2)
+  configuration: --prefix=/opt/homebrew/Cellar/ffmpeg/8.0.1_4 --enable-shared --enable-pthreads --enable-version3 --cc=clang --host-cflags= --host-ldflags= --enable-ffplay --enable-gpl --enable-libsvtav1 --enable-libopus --enable-libx264 --enable-libmp3lame --enable-libdav1d --enable-libvpx --enable-libx265 --enable-openssl --enable-videotoolbox --enable-audiotoolbox --enable-neon
+  libavutil      60.  8.100 / 60.  8.100
+  libavcodec     62. 11.100 / 62. 11.100
+  libavformat    62.  3.100 / 62.  3.100
+  libavdevice    62.  1.100 / 62.  1.100
+  libavfilter    11.  4.100 / 11.  4.100
+  libswscale      9.  1.100 /  9.  1.100
+  libswresample   6.  1.100 /  6.  1.100
+Input #0, rawvideo, from 'pipe:0':
+  Duration: N/A, start: 0.000000, bitrate: 5971968 kb/s
+  Stream #0:0: Video: rawvideo (BGR[24] / 0x18524742), bgr24, 3840x2160, 5971968 kb/s, 30 tbr, 30 tbn
+[AVFormatContext @ 0x133904c30] Unable to choose an output format for 'videos/video_001.mp4.tmp'; use a standard extension for the filename or specify the format manually.
+[out#0 @ 0x133904330] Error initializing the muxer for videos/video_001.mp4.tmp: Invalid argument
+Error opening output file videos/video_001.mp4.tmp.
+Error opening output files: Invalid argument
+
